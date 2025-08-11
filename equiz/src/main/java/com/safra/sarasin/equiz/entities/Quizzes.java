@@ -5,7 +5,10 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Entity(name = "Quizzes")
+import java.util.ArrayList;
+import java.util.List;
+
+@Entity(name = "quizzes")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -25,4 +28,6 @@ public class Quizzes {
     @Column(name = "active")
     private boolean active;
 
+    @OneToMany(mappedBy = "quiz", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<Questions> questions = new ArrayList<>();
 }

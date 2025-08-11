@@ -21,10 +21,10 @@ public class Users {
     @Column(name = "user_id")
     private Long userId;
 
-    @Column(name = "username")
+    @Column(name = "username", nullable = false, length = 50)
     private String userName;
 
-    @Column(name = "email")
+    @Column(name = "email", nullable = false, length = 100)
     private String email;
 
     @Column(name = "password")

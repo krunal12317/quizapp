@@ -20,7 +20,7 @@ public class Questions {
     @Column(name = "question_id")
     private Long questionId;
 
-    @Column(name = "question")
+    @Column(name = "question", nullable = false)
     private String question;
 
     @ManyToOne
@@ -28,7 +28,7 @@ public class Questions {
     private Quizzes quiz;
 
     @ToString.Exclude
-    @OneToMany(mappedBy = "questions", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.EAGER)
+    @OneToMany(mappedBy = "questions", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Options> options = new ArrayList<>();
 
 }

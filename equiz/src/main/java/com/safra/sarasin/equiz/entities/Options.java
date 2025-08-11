@@ -17,7 +17,7 @@ public class Options {
     @Column(name = "option_id")
     private Long optionId;
 
-    @Column(name = "text")
+    @Column(name = "text",  nullable = false)
     private String text;
 
     @Column(name = "next_question_id")

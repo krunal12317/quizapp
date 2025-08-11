@@ -2,14 +2,6 @@
 
 A React-based user interface for the Employee Quiz system that provides an interactive quiz experience for employees.
 
-## Getting Started
-
-To run the application locally, navigate to the project directory and execute:
-
-### `npm start`
-
-The application will launch at [http://localhost:3000](http://localhost:3000) and automatically open in your default browser.
-
 ## Backend Integration
 
 The frontend is designed to work with two different data sources:
@@ -27,3 +19,18 @@ The frontend is designed to work with two different data sources:
 ## Architecture
 
 The application automatically detects backend availability and seamlessly switches between connected and standalone modes, ensuring a consistent user experience regardless of the backend service status.
+
+### Prerequiste for Local Setup
+- Install nodejs
+
+## Getting Started
+
+To install the application dependencies, navigate to the project directory and execute:
+### `npm install`
+
+To run the application locally, navigate to the project directory and execute:
+
+### `npm start`
+
+The application will launch at [http://localhost:3000](http://localhost:3000) and automatically open in your default browser.
+
