@@ -1,0 +1,182 @@
+{
+    "title": "Weekly Employee Engagement Quiz",
+    "questions": [
+        {
+            "id": 1,
+            "text": "How satisfied are you with your current work-life balance?",
+            "options": [
+                {
+                    "id": 1,
+                    "text": "Very satisfied",
+                    "nextQuestionId": 2
+                },
+                {
+                    "id": 2,
+                    "text": "Satisfied",
+                    "nextQuestionId": 2
+                },
+                {
+                    "id": 3,
+                    "text": "Neutral",
+                    "nextQuestionId": 5
+                },
+                {
+                    "id": 4,
+                    "text": "Dissatisfied",
+                    "nextQuestionId": 5
+                },
+                {
+                    "id": 5,
+                    "text": "Very dissatisfied",
+                    "nextQuestionId": 5
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "text": "Do you prefer working from home or in the office?",
+            "options": [
+                {
+                    "id": 6,
+                    "text": "Home",
+                    "nextQuestionId": 3
+                },
+                {
+                    "id": 7,
+                    "text": "Office",
+                    "nextQuestionId": 3
+                },
+                {
+                    "id": 8,
+                    "text": "Neutral",
+                    "nextQuestionId": 3
+                },
+                {
+                    "id": 9,
+                    "text": "Hybrid",
+                    "nextQuestionId": 3
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "text": "What's your preferred beverage during work?",
+            "options": [
+                {
+                    "id": 10,
+                    "text": "Coffee",
+                    "nextQuestionId": 7
+                },
+                {
+                    "id": 11,
+                    "text": "Tea",
+                    "nextQuestionId": 7
+                },
+                {
+                    "id": 12,
+                    "text": "Water",
+                    "nextQuestionId": 4
+                },
+                {
+                    "id": 13,
+                    "text": "Energy drinks",
+                    "nextQuestionId": 4
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "text": "How would you rate team communication?",
+            "options": [
+                {
+                    "id": 14,
+                    "text": "Excellent",
+                    "nextQuestionId": 0
+                },
+                {
+                    "id": 15,
+                    "text": "Good",
+                    "nextQuestionId": 0
+                },
+                {
+                    "id": 16,
+                    "text": "Average",
+                    "nextQuestionId": 0
+                },
+                {
+                    "id": 17,
+                    "text": "Poor",
+                    "nextQuestionId": 0
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "text": "What is the primary factor affecting work-life balance?",
+            "options": [
+                {
+                    "id": 18,
+                    "text": "Salary Level",
+                    "nextQuestionId": 2
+                },
+                {
+                    "id": 19,
+                    "text": "Office Location",
+                    "nextQuestionId": 2
+                },
+                {
+                    "id": 20,
+                    "text": "Job Title",
+                    "nextQuestionId": 2
+                },
+                {
+                    "id": 21,
+                    "text": "Not Sure",
+                    "nextQuestionId": 6
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "text": "What is one effective strategy to improve work-life balance ?",
+            "options": [
+                {
+                    "id": 22,
+                    "text": "Setting boundaries between work and personal time",
+                    "nextQuestionId": 2
+                },
+                {
+                    "id": 23,
+                    "text": "Taking fewer breaks during work hours",
+                    "nextQuestionId": 2
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "text": "Do you prefer with milk and sugar?",
+            "options": [
+                {
+                    "id": 24,
+                    "text": "Milk and Sugar",
+                    "nextQuestionId": 4
+                },
+                {
+                    "id": 25,
+                    "text": "Only Milk",
+                    "nextQuestionId": 4
+                },
+                {
+                    "id": 26,
+                    "text": "Only Sugar",
+                    "nextQuestionId": 4
+                },
+                {
+                    "id": 27,
+                    "text": "No Milk or Sugar",
+                    "nextQuestionId": 4
+                }
+            ]
+        }
+    ]
+}
